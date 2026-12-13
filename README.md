@@ -35,7 +35,8 @@ StemMaker converts MP3, WAV, FLAC and more into `.stem.mp4` files with four sepa
 - Batch conversion of whole folders, resumes where it stopped
 - Built-in StemPlayer to listen to each stem before the gig
 - Includes StemTagger to set title, artist and cover of your stem files
-- New in 2.2: nine languages (English, German, Spanish, French, Portuguese, Italian, Japanese, Dutch, Polish)
+- New in 2.6: quality mode with a Mel-Band RoFormer for vocals, clearly fewer artifacts in the stems
+- Nine languages (English, German, Spanish, French, Portuguese, Italian, Japanese, Dutch, Polish)
 - Optional club level and bass fix for punchy, consistent stems
 
 ▶ [Watch StemMaker in 73 seconds on YouTube](https://youtu.be/B0LE8mc-MEM)
@@ -43,7 +44,7 @@ StemMaker converts MP3, WAV, FLAC and more into `.stem.mp4` files with four sepa
 [![Website](https://img.shields.io/badge/Website-elospeed.github.io%2FStemMaker-1f6feb?style=flat-square)](https://elospeed.github.io/StemMaker/)
 [![Repository](https://img.shields.io/badge/GitHub-StemMaker-24292f?style=flat-square&logo=github)](https://github.com/Elospeed/StemMaker)
 [![Release](https://img.shields.io/github/v/release/Elospeed/StemMaker?style=flat-square&label=Download)](https://github.com/Elospeed/StemMaker/releases/latest)
-[![License](https://img.shields.io/github/license/Elospeed/StemMaker?style=flat-square)](https://github.com/Elospeed/StemMaker/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-Freeware-2ea043?style=flat-square)](https://github.com/Elospeed/StemMaker/blob/main/LICENSE)
 
 <br clear="right">
 
