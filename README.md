@@ -4,13 +4,13 @@
 
 **Hobby DJ 🎧 · Electronics tinkerer 🔌 · Builder of small, useful software tools 🛠️**
 
-**Auf Deutsch:** *Hobby-DJ, Elektronik-Bastler und Entwickler kleiner, nützlicher Software-Tools. Alles kostenlos und Open Source.*
+**Auf Deutsch:** *Hobby-DJ, Elektronik-Bastler und Entwickler kleiner, nützlicher Software-Tools. Alles kostenlos, das meiste Open Source.*
 
 🌐 **All my tools on one page / Alle Tools auf einer Seite:** [elospeed.github.io](https://elospeed.github.io/)
 
 </div>
 
-I build the tools I miss myself: for the DJ booth and for the workbench. Everything here is free, open source and runs on plain Windows without a complicated setup.
+I build the tools I miss myself: for the DJ booth and for the workbench. Everything here is free and runs on plain Windows without a complicated setup. Most of it is open source; StemMaker is freeware since version 2.6.
 
 ## 🗂️ Projects by category
 
